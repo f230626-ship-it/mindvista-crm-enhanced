@@ -17,6 +17,7 @@ import {
   BarChart3,
   Bell,
   Shield,
+  Link2,
 } from "lucide-react";
 
 const repLinks = [
@@ -24,6 +25,7 @@ const repLinks = [
   { href: "/sales/my-progress", label: "My Progress", icon: TrendingUp },
   { href: "/sales/leads", label: "My Leads", icon: UserCheck },
   { href: "/sales/meetings", label: "Meetings", icon: CalendarDays },
+  { href: "/sales/linkedin", label: "LinkedIn", icon: Link2 },
   { href: "/sales/history", label: "Log History", icon: History },
 ];
 
@@ -32,6 +34,7 @@ const ownerLinks = [
   { href: "/sales/leads", label: "Leads", icon: UserCheck },
   { href: "/sales/meetings", label: "Meetings", icon: CalendarDays },
   { href: "/sales/analytics", label: "Analytics", icon: BarChart3 },
+  { href: "/sales/linkedin", label: "LinkedIn", icon: Link2 },
   { href: "/sales/admin/profiles", label: "Profiles", icon: Shield },
   { href: "/sales/admin/targets", label: "Targets", icon: Target },
   { href: "/sales/weekly", label: "Weekly Report", icon: FileBarChart },
