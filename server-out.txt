@@ -1,0 +1,47 @@
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://10.238.83.117:3000
+- Environments: .env.local
+✓ Ready in 17.3s
+○ Compiling proxy ...
+
+○ Compiling / ...
+ GET /login 200 in 2.6s (next.js: 1265ms, proxy.ts: 1046ms, application-code: 337ms)
+ GET /login 200 in 34.1s (next.js: 30.2s, proxy.ts: 100ms, application-code: 3.8s)
+ GET /sales/linkedin/intelligence 200 in 48s (next.js: 39.0s, proxy.ts: 870ms, application-code: 8.5s)
+ GET /sales/linkedin/intelligence 200 in 5.9s (next.js: 12ms, proxy.ts: 2.5s, application-code: 3.4s)
+ GET /sales/linkedin/intelligence 200 in 3.9s (next.js: 9ms, proxy.ts: 358ms, application-code: 3.5s)
+ GET /sales/linkedin/intelligence 200 in 3.1s (next.js: 20ms, proxy.ts: 241ms, application-code: 2.8s)
+ GET /sales/linkedin 200 in 1024ms (next.js: 100ms, proxy.ts: 255ms, application-code: 669ms)
+✓ Compiled in 837ms
+ GET /login 200 in 4.7s (next.js: 634ms, proxy.ts: 524ms, application-code: 3.6s)
+ GET /login 200 in 3.3s (next.js: 1396ms, proxy.ts: 1696ms, application-code: 223ms)
+ GET /sales/linkedin 200 in 4.8s (next.js: 780ms, proxy.ts: 1422ms, application-code: 2.6s)
+ GET /sales/linkedin 200 in 796ms (next.js: 22ms, proxy.ts: 296ms, application-code: 478ms)
+Parsed Skills.csv: 58 rows, type: skills
+Parsed Rich_Media.csv: 16 rows, type: rich_media
+Parsed Endorsement_Received_Info.csv: 11 rows, type: endorsements
+Parsed Learning.csv: 26 rows, type: learning
+Parsed Company Follows.csv: 96 rows, type: company_follows
+Parsed Registration.csv: 1 rows, type: unknown
+Parsed Profile.csv: 1 rows, type: profile
+Parsed Invitations.csv: 4160 rows, type: invitations
+Parsed Certifications.csv: 2 rows, type: certifications
+Parsed Events.csv: 6 rows, type: events
+Parsed PhoneNumbers.csv: 1 rows, type: unknown
+Parsed Email Addresses.csv: 1 rows, type: unknown
+Parsed Positions.csv: 6 rows, type: positions
+Parsed Projects.csv: 3 rows, type: projects
+Parsed Education.csv: 1 rows, type: education
+Parsed Jobs/Job Applications.csv: 33 rows, type: job_applications
+✓ Compiled in 1484ms
+ GET /login 200 in 1616ms (next.js: 702ms, proxy.ts: 429ms, application-code: 485ms)
+ GET /login 200 in 318ms (next.js: 44ms, proxy.ts: 22ms, application-code: 252ms)
+ POST /sales/linkedin 200 in 11.0s (next.js: 16ms, proxy.ts: 219ms, application-code: 10.8s)
+  └─ ƒ processLinkedInExport({}) in 7571ms src/actions/linkedin.ts
+ GET /sales/linkedin 200 in 1973ms (next.js: 606ms, proxy.ts: 348ms, application-code: 1020ms)
+ GET /sales/linkedin 200 in 1212ms (next.js: 10ms, proxy.ts: 248ms, application-code: 955ms)
+ GET /sales/linkedin/intelligence 200 in 4.2s (next.js: 500ms, proxy.ts: 451ms, application-code: 3.3s)
+ GET /sales/linkedin/intelligence 200 in 3.6s (next.js: 198ms, proxy.ts: 341ms, application-code: 3.0s)
+ GET /sales/linkedin/intelligence 200 in 4.4s (next.js: 9ms, proxy.ts: 202ms, application-code: 4.2s)
+ GET /sales/linkedin/intelligence 200 in 3.1s (next.js: 9ms, proxy.ts: 362ms, application-code: 2.8s)

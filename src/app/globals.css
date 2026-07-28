@@ -25,6 +25,14 @@
   --color-chart-3: var(--chart-3);
   --color-chart-2: var(--chart-2);
   --color-chart-1: var(--chart-1);
+  --color-outreach-accent: var(--outreach-accent);
+  --color-outreach-accent-foreground: var(--outreach-accent-foreground);
+  --color-outreach-teal: var(--outreach-teal);
+  --color-outreach-purple: var(--outreach-purple);
+  --color-outreach-rose: var(--outreach-rose);
+  --color-outreach-grid: var(--outreach-grid);
+  --color-outreach-axis: var(--outreach-axis);
+  --color-outreach-partial: var(--outreach-partial);
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -86,6 +94,15 @@
   --sidebar-accent-foreground: #12171e;
   --sidebar-border: #E0DED8;
   --sidebar-ring: #e5a158;
+  /* LinkedIn Outreach dashboard chart & KPI colors (light) */
+  --outreach-accent: #d97706;
+  --outreach-accent-foreground: #0f172a;
+  --outreach-teal: #0d9488;
+  --outreach-purple: #7c3aed;
+  --outreach-rose: #e11d48;
+  --outreach-grid: #e2e8f0;
+  --outreach-axis: #64748b;
+  --outreach-partial: #dc2626;
 }
 
 .dark {
@@ -122,6 +139,15 @@
   --sidebar-accent-foreground: #f1f5f9;
   --sidebar-border: #1e293b;
   --sidebar-ring: #e5a158;
+  /* LinkedIn Outreach dashboard chart & KPI colors (dark) */
+  --outreach-accent: #f59e0b;
+  --outreach-accent-foreground: #0f172a;
+  --outreach-teal: #2dd4bf;
+  --outreach-purple: #a78bfa;
+  --outreach-rose: #fb7185;
+  --outreach-grid: rgba(255, 255, 255, 0.08);
+  --outreach-axis: #94a3b8;
+  --outreach-partial: #f87171;
 }
 
 @layer base {
@@ -577,4 +603,401 @@
   box-shadow:
     0 1px 0 0 rgba(229, 161, 88, 0.18),
     0 2px 12px -4px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ── Premium Glassmorphic Neon Glowing Cards ── */
+.glass-card-base {
+  backdrop-filter: blur(16px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Blue Glow */
+.glass-card-glow-blue {
+  backdrop-filter: blur(16px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  @apply border-blue-500/20 bg-blue-950/5;
+  box-shadow: 0 4px 20px -4px rgba(59, 130, 246, 0.08);
+}
+.dark .glass-card-glow-blue {
+  @apply bg-slate-950/45 border-blue-500/35;
+  box-shadow: 0 0 25px -5px rgba(59, 130, 246, 0.15), inset 0 0 15px -5px rgba(59, 130, 246, 0.1);
+}
+.glass-card-glow-blue:hover {
+  @apply border-blue-500/40 -translate-y-0.5;
+  box-shadow: 0 0 30px -3px rgba(59, 130, 246, 0.25), inset 0 0 20px -5px rgba(59, 130, 246, 0.15);
+}
+
+/* Green Glow */
+.glass-card-glow-green {
+  backdrop-filter: blur(16px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  @apply border-emerald-500/20 bg-emerald-950/5;
+  box-shadow: 0 4px 20px -4px rgba(16, 185, 129, 0.08);
+}
+.dark .glass-card-glow-green {
+  @apply bg-slate-950/45 border-emerald-500/35;
+  box-shadow: 0 0 25px -5px rgba(16, 185, 129, 0.15), inset 0 0 15px -5px rgba(16, 185, 129, 0.1);
+}
+.glass-card-glow-green:hover {
+  @apply border-emerald-500/40 -translate-y-0.5;
+  box-shadow: 0 0 30px -3px rgba(16, 185, 129, 0.25), inset 0 0 20px -5px rgba(16, 185, 129, 0.15);
+}
+
+/* Amber/Orange Glow */
+.glass-card-glow-amber {
+  backdrop-filter: blur(16px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  @apply border-amber-500/20 bg-amber-950/5;
+  box-shadow: 0 4px 20px -4px rgba(245, 158, 11, 0.08);
+}
+.dark .glass-card-glow-amber {
+  @apply bg-slate-950/45 border-amber-500/35;
+  box-shadow: 0 0 25px -5px rgba(245, 158, 11, 0.15), inset 0 0 15px -5px rgba(245, 158, 11, 0.1);
+}
+.glass-card-glow-amber:hover {
+  @apply border-amber-500/40 -translate-y-0.5;
+  box-shadow: 0 0 30px -3px rgba(245, 158, 11, 0.25), inset 0 0 20px -5px rgba(245, 158, 11, 0.15);
+}
+
+/* Violet/Purple Glow */
+.glass-card-glow-violet {
+  backdrop-filter: blur(16px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  @apply border-violet-500/20 bg-violet-950/5;
+  box-shadow: 0 4px 20px -4px rgba(139, 92, 246, 0.08);
+}
+.dark .glass-card-glow-violet {
+  @apply bg-slate-950/45 border-violet-500/35;
+  box-shadow: 0 0 25px -5px rgba(139, 92, 246, 0.15), inset 0 0 15px -5px rgba(139, 92, 246, 0.1);
+}
+.glass-card-glow-violet:hover {
+  @apply border-violet-500/40 -translate-y-0.5;
+  box-shadow: 0 0 30px -3px rgba(139, 92, 246, 0.25), inset 0 0 20px -5px rgba(139, 92, 246, 0.15);
+}
+
+/* Primary/Brand Glow */
+.glass-card-glow-primary {
+  backdrop-filter: blur(16px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  @apply border-primary/20 bg-primary/5;
+  box-shadow: 0 4px 20px -4px rgba(229, 161, 88, 0.08);
+}
+.dark .glass-card-glow-primary {
+  @apply bg-slate-950/45 border-primary/35;
+  box-shadow: 0 0 25px -5px rgba(229, 161, 88, 0.15), inset 0 0 15px -5px rgba(229, 161, 88, 0.1);
+}
+.glass-card-glow-primary:hover {
+  @apply border-primary/50 -translate-y-0.5;
+  box-shadow: 0 0 30px -3px rgba(229, 161, 88, 0.25), inset 0 0 20px -5px rgba(229, 161, 88, 0.15);
+}
+
+/* Modern scrollbar */
+.scrollbar-modern::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+.scrollbar-modern::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-modern::-webkit-scrollbar-thumb {
+  background-color: transparent;
+  border-radius: 20px;
+  transition: background-color 0.2s ease;
+}
+.scrollbar-modern:hover::-webkit-scrollbar-thumb {
+  background-color: rgba(var(--sidebar-foreground), 0.15);
+}
+.dark .scrollbar-modern:hover::-webkit-scrollbar-thumb {
+  background-color: rgba(var(--sidebar-foreground), 0.15);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   ENTERPRISE RESPONSIVE UTILITIES
+   Production-ready responsive patterns for all devices and zoom levels
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Touch-friendly minimum hit targets (WCAG 2.5.5 Level AAA) */
+.touch-target {
+  min-height: 44px !important;
+  min-width: 44px !important;
+}
+
+/* Prevent overscroll bounce for better mobile UX */
+.overscroll-contain {
+  overscroll-behavior: contain;
+}
+
+/* Safe area insets for notched devices (iPhone X+, etc.) */
+.safe-top {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+.safe-bottom {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+.safe-left {
+  padding-left: max(0.5rem, env(safe-area-inset-left));
+}
+.safe-right {
+  padding-right: max(0.5rem, env(safe-area-inset-right));
+}
+
+/* Responsive text utilities with fluid scaling */
+.text-fluid-xs {
+  font-size: clamp(0.6875rem, 0.65rem + 0.19vw, 0.75rem);
+}
+.text-fluid-sm {
+  font-size: clamp(0.8125rem, 0.77rem + 0.21vw, 0.875rem);
+}
+.text-fluid-base {
+  font-size: clamp(0.9375rem, 0.89rem + 0.24vw, 1rem);
+}
+.text-fluid-lg {
+  font-size: clamp(1.0625rem, 1rem + 0.31vw, 1.125rem);
+}
+.text-fluid-xl {
+  font-size: clamp(1.1875rem, 1.11rem + 0.39vw, 1.25rem);
+}
+.text-fluid-2xl {
+  font-size: clamp(1.375rem, 1.27rem + 0.52vw, 1.5rem);
+}
+.text-fluid-3xl {
+  font-size: clamp(1.75rem, 1.59rem + 0.78vw, 1.875rem);
+}
+.text-fluid-4xl {
+  font-size: clamp(2rem, 1.79rem + 1.05vw, 2.25rem);
+}
+
+/* Responsive spacing utilities */
+.space-fluid-x > * + * {
+  margin-left: clamp(0.5rem, 0.4rem + 0.5vw, 1rem);
+}
+.space-fluid-y > * + * {
+  margin-top: clamp(0.5rem, 0.4rem + 0.5vw, 1rem);
+}
+.gap-fluid {
+  gap: clamp(0.75rem, 0.65rem + 0.5vw, 1.25rem);
+}
+
+/* Extra small breakpoint utilities (475px+) */
+@media (min-width: 475px) {
+  .xs\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .xs\:flex-row {
+    flex-direction: row;
+  }
+  .xs\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+  .xs\:block {
+    display: block;
+  }
+  .xs\:hidden {
+    display: none;
+  }
+}
+
+/* Better focus visibility for keyboard navigation */
+.focus-visible\:ring-primary:focus-visible {
+  outline: 2px solid hsl(var(--primary));
+  outline-offset: 2px;
+}
+
+/* Truncate with ellipsis (single line) */
+.truncate-1 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Truncate with ellipsis (multi-line) */
+.line-clamp-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Touch manipulation for better mobile performance */
+.touch-manipulation {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   END RESPONSIVE UTILITIES
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   PROFILE INTELLIGENCE DASHBOARD — LIGHT MODE READABILITY
+   Scoped entirely to .pi-dashboard / .pi-card — nothing else in the app
+   is affected. All rules are :root:not(.dark) — dark mode is 100% unchanged.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Page title (hardcoded text-white → slate-900 in light mode) ── */
+:root:not(.dark) .pi-dashboard h1 {
+  color: #0f172a !important;
+  font-weight: 800;
+}
+
+/* ── Eyebrow "LINKEDIN OUTREACH" label ── */
+:root:not(.dark) .pi-dashboard .pi-eyebrow {
+  color: #b45309 !important;
+}
+
+/* ── Page subtitle / description ── */
+:root:not(.dark) .pi-dashboard .pi-subtitle {
+  color: #374151 !important;
+  font-weight: 500;
+}
+
+/* ── "Showing: <name>" row ── */
+:root:not(.dark) .pi-dashboard .pi-showing {
+  color: #374151 !important;
+  font-weight: 500;
+}
+:root:not(.dark) .pi-dashboard .pi-showing .pi-name {
+  color: #0f172a !important;
+  font-weight: 700;
+}
+
+/* ── Reporting window: "REPORTING WINDOW" label ── */
+:root:not(.dark) .pi-dashboard .pi-rw-label {
+  color: #64748b !important;
+  font-weight: 600;
+}
+
+/* ── Reporting window: date range string ── */
+:root:not(.dark) .pi-dashboard .pi-rw-value {
+  color: #1e293b !important;
+  font-weight: 700;
+}
+
+/* ── Profile chip (amber pill) ── */
+:root:not(.dark) .pi-dashboard .pi-chip {
+  color: #1e293b !important;
+  background-color: rgba(245, 158, 11, 0.09) !important;
+  border-color: rgba(180, 83, 9, 0.35) !important;
+}
+
+/* ── Granularity toggle wrapper ── */
+:root:not(.dark) .pi-dashboard .pi-granularity {
+  background-color: #f1f5f9 !important;
+  border-color: #d1d5db !important;
+}
+:root:not(.dark) .pi-dashboard .pi-granularity button:not([class*="bg-amber"]) {
+  color: #374151 !important;
+}
+
+/* ── All dark-navy cards (KPI + chart + footer): swap to white in light mode ── */
+:root:not(.dark) .pi-card {
+  background-color: #ffffff !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.08), 0 1px 2px -1px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* ── Chart card title h3 (was text-white) ── */
+:root:not(.dark) .pi-card h3 {
+  color: #0f172a !important;
+  font-weight: 700;
+}
+
+/* ── Chart card description (was text-slate-400 ~#94a3b8 — poor on white) ── */
+:root:not(.dark) .pi-card p {
+  color: #475569 !important;
+  font-weight: 500;
+}
+
+/* ── Chart card legend labels (text-slate-400 text-xs font-medium) ── */
+:root:not(.dark) .pi-card div[class*="text-slate-400"] {
+  color: #475569 !important;
+  font-weight: 600;
+}
+
+/* ── KPI card label (uses inline style color+"99" — filter brings it up on white) ── */
+:root:not(.dark) .pi-card > span:first-child {
+  filter: brightness(0.72) saturate(1.4) !important;
+}
+
+/* ── KPI card "over selected window" subtitle ── */
+:root:not(.dark) .pi-card > span:last-child {
+  color: #64748b !important;
+  font-weight: 500;
+}
+
+/* ── Footer h4 title (was text-white) ── */
+:root:not(.dark) .pi-card h4 {
+  color: #0f172a !important;
+  font-weight: 700;
+}
+
+/* ── Footer body text (was text-slate-400 inside space-y-3) ── */
+:root:not(.dark) .pi-card div[class*="space-y-3"] {
+  color: #374151 !important;
+}
+:root:not(.dark) .pi-card div[class*="space-y-3"] p {
+  color: #374151 !important;
+}
+
+/* ── Footer strong labels (was text-slate-200 ≈ #e2e8f0 — invisible on white) ── */
+:root:not(.dark) .pi-card strong {
+  color: #111827 !important;
+  font-weight: 700;
+}
+
+/* ── Footer inline code (was text-amber-400/80) ── */
+:root:not(.dark) .pi-card code {
+  color: #b45309 !important;
+}
+
+/* ── Footer metadata last-import line ── */
+:root:not(.dark) .pi-card p[class*="text-slate-500"] {
+  color: #64748b !important;
+}
+:root:not(.dark) .pi-card p[class*="text-slate-500"] span {
+  color: #475569 !important;
+}
+
+/* ── Chart grid lines: 10% stroke-opacity is invisible on white; lift to 22% ── */
+:root:not(.dark) .pi-dashboard .recharts-cartesian-grid line {
+  stroke: rgba(100, 116, 139, 0.22) !important;
+}
+
+/* ── Upload / empty state card ── */
+:root:not(.dark) .pi-dashboard [class*="border-dashed"] {
+  border-color: #cbd5e1 !important;
+  background-color: #f8fafc !important;
+}
+:root:not(.dark) .pi-dashboard [class*="border-dashed"] h3 {
+  color: #0f172a !important;
+  font-weight: 700;
+}
+:root:not(.dark) .pi-dashboard [class*="border-dashed"] p {
+  color: #475569 !important;
+  font-weight: 500;
 }

@@ -84,26 +84,17 @@ export function EditEmployeeDialog({
 
   useEffect(() => {
     if (open) {
-      const applyChanges = () => {
-        setRole(employee.role);
-        setStatus(employee.status);
-        setEmploymentType(employee.employment_type);
-        setWorkLocation(employee.work_location);
-        setManagerId(employee.manager_id ?? "");
-        setLeadId(employee.lead_id ?? "");
-        setDepartmentId(employee.department_id ?? "");
-        setPaymentCycle(employee.payment_cycle ?? "monthly");
-        setPhotoPreview(employee.profile_photo_url);
-      };
-      
-      if (role !== employee.role) {
-        // Only update state if it's actually different to avoid cascading
-        setTimeout(applyChanges, 0);
-      } else {
-        applyChanges();
-      }
+      setRole(employee.role);
+      setStatus(employee.status);
+      setEmploymentType(employee.employment_type);
+      setWorkLocation(employee.work_location);
+      setManagerId(employee.manager_id ?? "");
+      setLeadId(employee.lead_id ?? "");
+      setDepartmentId(employee.department_id ?? "");
+      setPaymentCycle(employee.payment_cycle ?? "monthly");
+      setPhotoPreview(employee.profile_photo_url);
     }
-  }, [open, employee, role]);
+  }, [open, employee]);
 
   const managerOptions = useMemo(
     () =>
